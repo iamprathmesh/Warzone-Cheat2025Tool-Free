@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-3.2.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
-![Status](https://img.shields.io/badge/status-Use%20at%20Own%20Risk-red)
+
 
 ## 📋 Features
 
